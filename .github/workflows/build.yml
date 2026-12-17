@@ -90,14 +90,24 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Resolve app version
+        id: app_version
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            version="${GITHUB_REF_NAME#v}"
+          else
+            version="$(sed -n 's/^appVersion=//p' gradle.properties)"
+          fi
+          echo "value=${version}" >> "$GITHUB_OUTPUT"
+
       - name: Build and test
-        run: ./gradlew build
+        run: ./gradlew build -PappVersion=${{ steps.app_version.outputs.value }}
 
       # Installers are only produced for tags and manual runs. Pull requests and
       # regular main pushes still validate compilation and tests on every runner.
       - name: Package native distribution
         if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
-        run: ./gradlew :desktopApp:${{ matrix.task }}
+        run: ./gradlew :desktopApp:${{ matrix.task }} -PappVersion=${{ steps.app_version.outputs.value }}
 
       # Both macOS runners produce RedisCompose-1.0.0.dmg, so tag them by CPU
       # before uploading; otherwise the release would keep only one architecture.

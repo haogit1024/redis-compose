@@ -52,7 +52,7 @@
 ./gradlew :desktopApp:packageMsi
 ```
 
-macOS 产物：`desktopApp/build/compose/binaries/main/dmg/RedisCompose-1.0.0-arm64.dmg`（CI）或 `RedisCompose-1.0.0.dmg`（本地打包）。
+macOS 产物：`desktopApp/build/compose/binaries/main/dmg/RedisCompose-1.0.2-arm64.dmg`（CI）或 `RedisCompose-1.0.2.dmg`（本地打包，版本取自 `gradle.properties` 的 `appVersion`）。
 
 Windows/Linux 分别生成 MSI/DEB；需在对应平台执行打包任务。
 
@@ -65,9 +65,11 @@ Windows/Linux 分别生成 MSI/DEB；需在对应平台执行打包任务。
 3. 创建 GitHub Release，附带四个安装包与 `SHA256SUMS.txt`；`v0.2.0-beta.1` 这类标签会自动标记为预发布。
 
 ```bash
-git tag v0.1.0
-git push origin v0.1.0
+git tag v1.0.2
+git push origin v1.0.2
 ```
+
+界面版本号、安装包版本和 Release 版本统一来自 `gradle.properties` 的 `appVersion`；推送 `v*` 标签时 CI 会自动把标签版本（去掉 `v`）传给 Gradle。
 
 普通 `main` push 和 PR 只做代码风格检查与三平台测试，不生成安装包；需要临时产物时在 Actions 里手动运行 `workflow_dispatch`。安装包当前未做 macOS 公证或 Windows 代码签名。
 
@@ -141,7 +143,7 @@ app/src/
 - 大值只限制展示，不截断原始数据；超大文本“仍然编辑”仍可能带来输入延迟。
 - 安装包图标已包含；代码签名/公证与 Windows/Linux 实机打包仍未配置。
 - 批量删除 Key 尚未实现；单 Key 删除确认可关闭。
-- macOS 安装包的 bundle version 为 1.0.0（jpackage 要求首位非 0），应用内产品版本为 0.1.0。
+- 安装包版本跟随 `appVersion`；jpackage 要求首位不能为 0，因此 `0.x` 版本会回退为安装包 bundle version `1.0.0`，应用内版本仍显示实际版本。
 
 ## 参考
 

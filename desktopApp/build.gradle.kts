@@ -17,6 +17,14 @@ kotlin {
     jvmToolchain(21)
 }
 
+val appVersion = providers.gradleProperty("appVersion").orElse("1.0.2")
+
+fun jpackageVersion(version: String): String {
+    val base = version.substringBefore('-')
+    // jpackage on macOS rejects versions whose first component is 0.
+    return if (base.startsWith("0.")) "1.0.0" else base
+}
+
 dependencies {
     implementation(projects.app)
 
@@ -33,9 +41,7 @@ compose.desktop {
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "RedisCompose"
-            // jpackage on macOS rejects versions whose first component is 0, so the bundle
-            // version is 1.0.0 while the in-app product version remains 0.1.0.
-            packageVersion = "1.0.0"
+            packageVersion = jpackageVersion(appVersion.get())
             description = "Redis Compose — a local-first Redis workspace"
             vendor = "Redis Compose"
             copyright = "© 2026 Redis Compose contributors"

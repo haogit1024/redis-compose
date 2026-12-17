@@ -12,11 +12,39 @@ ktlint {
     }
 }
 
+val appVersion = providers.gradleProperty("appVersion").orElse("1.0.2")
+val generatedAppVersionDir = layout.buildDirectory.dir("generated/appVersion/kotlin")
+
+val generateAppVersion by tasks.registering {
+    val version = appVersion
+    val outputDir = generatedAppVersionDir
+    inputs.property("appVersion", version)
+    outputs.dir(outputDir)
+    doLast {
+        val value = version.get()
+        val file = outputDir.get().file("com/czh/rediscompose/app/AppVersion.kt").asFile
+        file.parentFile.mkdirs()
+        file.writeText(
+            """
+            package com.czh.rediscompose.app
+
+            internal object AppVersion {
+                const val VERSION = "$value"
+                const val SHORT_VERSION = "v$value"
+            }
+            """.trimIndent() + "\n",
+        )
+    }
+}
+
 kotlin {
     jvmToolchain(21)
     jvm()
 
     sourceSets {
+        commonMain {
+            kotlin.srcDir(generateAppVersion)
+        }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
