@@ -39,8 +39,17 @@
 # 热重载开发（如 IDE 支持）
 ./gradlew :desktopApp:hotRun --auto
 
-# 打包当前平台安装包
+# 打包当前平台安装包（自动选择格式）
 ./gradlew :desktopApp:packageDistributionForCurrentOS
+
+# macOS：生成 DMG
+./gradlew :desktopApp:packageDmg
+
+# Linux：生成 DEB
+./gradlew :desktopApp:packageDeb
+
+# Windows：生成 MSI
+./gradlew :desktopApp:packageMsi
 ```
 
 macOS 产物：`desktopApp/build/compose/binaries/main/dmg/RedisCompose-1.0.0-arm64.dmg`（CI）或 `RedisCompose-1.0.0.dmg`（本地打包）。
