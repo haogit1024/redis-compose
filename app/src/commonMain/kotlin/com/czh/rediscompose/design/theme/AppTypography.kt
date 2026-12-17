@@ -94,370 +94,370 @@ fun rememberAppTypography(): AppTypography {
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(650),
-                    fontSize = 28.sp,
+                    fontSize = 31.sp,
                     letterSpacing = (-0.9).sp,
-                    lineHeight = 34.sp,
+                    lineHeight = 37.5.sp,
                 ),
             pageTitle =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(650),
-                    fontSize = 22.sp,
+                    fontSize = 24.sp,
                     letterSpacing = (-0.7).sp,
-                    lineHeight = 27.sp,
+                    lineHeight = 29.5.sp,
                 ),
             keyTitle =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight(550),
-                    fontSize = 18.sp,
+                    fontSize = 20.sp,
                     letterSpacing = (-0.4).sp,
-                    lineHeight = 24.sp,
+                    lineHeight = 26.5.sp,
                 ),
             sectionTitle =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(600),
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     letterSpacing = (-0.15).sp,
-                    lineHeight = 20.sp,
+                    lineHeight = 22.sp,
                 ),
             cardTitle =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 12.sp,
+                    fontSize = 13.sp,
                     letterSpacing = (-0.06).sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             body =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 19.sp,
+                    lineHeight = 21.sp,
                 ),
             bodyStrong =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(550),
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 19.sp,
+                    lineHeight = 21.sp,
                 ),
             bodySmall =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 11.5.sp,
+                    fontSize = 12.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             caption =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 11.sp,
+                    fontSize = 12.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             microLabel =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(600),
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 1.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             monoValue =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 11.sp,
+                    fontSize = 12.sp,
                     letterSpacing = (-0.1).sp,
-                    lineHeight = 17.sp,
+                    lineHeight = 18.5.sp,
                 ),
             monoMeta =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 9.5.sp,
+                    fontSize = 10.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 14.sp,
+                    lineHeight = 15.5.sp,
                 ),
             monoMicro =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 8.5.sp,
+                    fontSize = 9.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 11.sp,
+                    lineHeight = 12.sp,
                 ),
             monoKeyRow =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 10.5.sp,
+                    fontSize = 11.5.sp,
                     letterSpacing = (-0.21).sp,
-                    lineHeight = 14.sp,
+                    lineHeight = 15.5.sp,
                 ),
             monoBody =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 11.5.sp,
+                    fontSize = 12.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 18.sp,
+                    lineHeight = 20.sp,
                 ),
             code =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 11.sp,
+                    fontSize = 12.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 21.sp,
+                    lineHeight = 23.sp,
                 ),
             codeGutter =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 21.sp,
+                    lineHeight = 23.sp,
                     textAlign = TextAlign.End,
                 ),
             metaValue =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 12.sp,
+                    fontSize = 13.sp,
                     letterSpacing = (-0.1).sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             metaLabel =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 8.5.sp,
+                    fontSize = 9.5.sp,
                     letterSpacing = 0.68.sp,
-                    lineHeight = 11.sp,
+                    lineHeight = 12.sp,
                 ),
             collectionIndex =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             terminal =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 10.5.sp,
+                    fontSize = 11.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 18.7.sp,
+                    lineHeight = 20.5.sp,
                 ),
             terminalSmall =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 8.5.sp,
+                    fontSize = 9.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             button =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 12.sp,
+                    fontSize = 13.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             buttonSmall =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 11.5.sp,
+                    fontSize = 12.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 15.sp,
+                    lineHeight = 16.5.sp,
                 ),
             input =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 12.sp,
+                    fontSize = 13.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 18.sp,
+                    lineHeight = 20.sp,
                 ),
             badge =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(550),
-                    fontSize = 9.5.sp,
+                    fontSize = 10.5.sp,
                     letterSpacing = 0.2.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             typeChip =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight(600),
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.54.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             filterChip =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(550),
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.18.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             kpiValue =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight(550),
-                    fontSize = 22.sp,
+                    fontSize = 24.sp,
                     letterSpacing = (-0.9).sp,
-                    lineHeight = 24.sp,
+                    lineHeight = 26.5.sp,
                 ),
             kpiLabel =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 8.5.sp,
+                    fontSize = 9.5.sp,
                     letterSpacing = 0.68.sp,
-                    lineHeight = 11.sp,
+                    lineHeight = 12.sp,
                 ),
             chartTitle =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 11.5.sp,
+                    fontSize = 12.5.sp,
                     letterSpacing = (-0.06).sp,
-                    lineHeight = 15.sp,
+                    lineHeight = 16.5.sp,
                 ),
             chartAxis =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 8.sp,
+                    fontSize = 9.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 10.sp,
+                    lineHeight = 11.sp,
                 ),
             tableText =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             tableHeader =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 8.sp,
+                    fontSize = 9.sp,
                     letterSpacing = 0.56.sp,
-                    lineHeight = 10.sp,
+                    lineHeight = 11.sp,
                 ),
             healthText =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 9.5.sp,
+                    fontSize = 10.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             healthDetail =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 8.sp,
+                    fontSize = 9.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 10.sp,
+                    lineHeight = 11.sp,
                 ),
             liveBadge =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 8.sp,
+                    fontSize = 9.sp,
                     letterSpacing = 0.16.sp,
-                    lineHeight = 10.sp,
+                    lineHeight = 11.sp,
                 ),
             kbd =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 9.5.sp,
+                    fontSize = 10.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 12.sp,
+                    lineHeight = 13.sp,
                 ),
             segment =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 10.5.sp,
+                    fontSize = 11.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 14.sp,
+                    lineHeight = 15.5.sp,
                 ),
             tooltip =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 10.sp,
+                    fontSize = 11.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 13.sp,
+                    lineHeight = 14.5.sp,
                 ),
             settingsLabel =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W500,
-                    fontSize = 11.5.sp,
+                    fontSize = 12.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 16.sp,
+                    lineHeight = 17.5.sp,
                 ),
             settingsHint =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 9.5.sp,
+                    fontSize = 10.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 14.sp,
+                    lineHeight = 15.5.sp,
                 ),
             settingsSectionTitle =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight.W600,
-                    fontSize = 12.5.sp,
+                    fontSize = 14.sp,
                     letterSpacing = (-0.06).sp,
-                    lineHeight = 17.sp,
+                    lineHeight = 18.5.sp,
                 ),
             settingsSectionDesc =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 10.5.sp,
+                    fontSize = 11.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 15.sp,
+                    lineHeight = 16.5.sp,
                 ),
             paletteInput =
                 TextStyle(
                     fontFamily = uiFamily,
                     fontWeight = FontWeight(450),
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 20.sp,
+                    lineHeight = 22.sp,
                 ),
             aboutMono =
                 TextStyle(
                     fontFamily = monoFamily,
                     fontWeight = FontWeight.W400,
-                    fontSize = 9.sp,
+                    fontSize = 10.sp,
                     letterSpacing = 0.sp,
-                    lineHeight = 13.sp,
+                    lineHeight = 14.5.sp,
                 ),
         )
     }

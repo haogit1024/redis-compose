@@ -12,6 +12,9 @@ import com.czh.rediscompose.createDesktopAppContainer
 import java.awt.Dimension
 
 fun main() {
+    // Unpackaged macOS launches (IDE / ./gradlew run) otherwise show the main class name in the app menu.
+    System.setProperty("apple.awt.application.name", AppInfo.NAME)
+
     application {
         Window(
             onCloseRequest = ::exitApplication,
