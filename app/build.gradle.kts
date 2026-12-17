@@ -13,6 +13,7 @@ ktlint {
 }
 
 kotlin {
+    jvmToolchain(21)
     jvm()
 
     sourceSets {

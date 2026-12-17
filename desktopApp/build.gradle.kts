@@ -13,6 +13,10 @@ ktlint {
     }
 }
 
+kotlin {
+    jvmToolchain(21)
+}
+
 dependencies {
     implementation(projects.app)
 

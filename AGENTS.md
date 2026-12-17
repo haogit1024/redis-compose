@@ -19,7 +19,7 @@ Redis Compose 是一个 **Compose Desktop** 的 Redis 桌面工作台，使用 K
 | Redis | Jedis | 5.2.0 |
 | SSH | JSch (mwiede) | 2.28.8 |
 | 构建 | Gradle Kotlin DSL | 9.6.0 |
-| 目标 | Desktop (JVM) | JDK 17+ |
+| 目标 | Desktop (JVM) | JDK 21 |
 
 ## 模块
 

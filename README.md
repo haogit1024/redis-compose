@@ -17,7 +17,7 @@
 
 ## 环境
 
-- JDK 17+（推荐 JDK 21；Gradle 会通过 toolchain resolver 获取打包所需 JDK）
+- JDK 21（不限定 OpenJDK 发行版；Gradle 会复用本机已安装的 JDK 21，不自动下载）
 - macOS / Windows / Linux 桌面
 - 首次运行不需要 Redis；没有连接时显示空状态
 
