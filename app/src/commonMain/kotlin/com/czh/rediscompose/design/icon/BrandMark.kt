@@ -39,9 +39,9 @@ fun BrandMark(
                     Brush.linearGradient(
                         colors =
                             listOf(
-                                Color(0xFFA49BFF),
-                                Color(0xFF6C67F2),
-                                Color(0xFF27D3B4),
+                                Color(0xFFF4B183),
+                                Color(0xFFD97736),
+                                Color(0xFF9C3D12),
                             ),
                         start = Offset.Zero,
                         end = Offset.Infinite,

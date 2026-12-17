@@ -17,6 +17,7 @@ enum class ThemeMode {
 
 @Serializable
 enum class Accent {
+    EMBER,
     IRIS,
     MINT,
     SKY,

@@ -27,7 +27,7 @@ import com.czh.rediscompose.design.theme.LocalAppColors
 import com.czh.rediscompose.design.theme.LocalAppDimens
 import com.czh.rediscompose.domain.settings.Accent
 
-/** Five accent dots; the selected one gets a contrast ring and an inner dot. */
+/** Accent dots; the selected one gets a contrast ring and an inner dot. */
 @Composable
 fun AccentSwatches(
     selected: Accent,
@@ -99,6 +99,7 @@ private fun AccentSwatch(
 
 internal fun Accent.displayName(): String =
     when (this) {
+        Accent.EMBER -> "Ember"
         Accent.IRIS -> "Iris"
         Accent.MINT -> "Mint"
         Accent.SKY -> "Sky"
@@ -111,7 +112,7 @@ internal fun Accent.displayName(): String =
 private fun AccentSwatchesPreview() {
     AppTheme(dark = true) {
         Box(Modifier.background(LocalAppColors.current.surface).padding(16.dp)) {
-            AccentSwatches(selected = Accent.IRIS, onSelect = {})
+            AccentSwatches(selected = Accent.EMBER, onSelect = {})
         }
     }
 }
@@ -119,9 +120,9 @@ private fun AccentSwatchesPreview() {
 @Preview(widthDp = 240, heightDp = 80)
 @Composable
 private fun AccentSwatchesLightPreview() {
-    AppTheme(dark = false, accent = Accent.MINT) {
+    AppTheme(dark = false, accent = Accent.EMBER) {
         Box(Modifier.background(LocalAppColors.current.surface).padding(16.dp)) {
-            AccentSwatches(selected = Accent.MINT, onSelect = {})
+            AccentSwatches(selected = Accent.EMBER, onSelect = {})
         }
     }
 }

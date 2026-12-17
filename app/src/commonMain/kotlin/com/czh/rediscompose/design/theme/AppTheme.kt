@@ -32,7 +32,7 @@ val LocalAppTypography =
 @Composable
 fun AppTheme(
     dark: Boolean,
-    accent: Accent = Accent.IRIS,
+    accent: Accent = Accent.EMBER,
     density: UiDensity = UiDensity.COMFORTABLE,
     content: @Composable () -> Unit,
 ) {

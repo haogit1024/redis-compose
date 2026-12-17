@@ -12,7 +12,7 @@ enum class ValueFormat { AUTO, JSON, TEXT, HEX }
 data class AppSettings(
     val schemaVersion: Int = 1,
     val theme: ThemeMode = ThemeMode.SYSTEM,
-    val accent: Accent = Accent.IRIS,
+    val accent: Accent = Accent.EMBER,
     val density: UiDensity = UiDensity.COMFORTABLE,
     val uiFont: String = "Inter",
     val editorFont: String = "JetBrains Mono",

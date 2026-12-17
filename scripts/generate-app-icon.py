@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the Redis Compose app icon (PNG/ICNS/ICO) from the brand mark.
 
-The mark mirrors `design/icon/BrandMark.kt`: a diagonal iris→mint tile with three
+The mark mirrors `design/icon/BrandMark.kt`: a diagonal ember tile with three
 stacked white bars. Run from the repository root:
 
     python3 scripts/generate-app-icon.py
@@ -22,9 +22,9 @@ MASTER = 1024
 TILE = 832
 MARGIN = (MASTER - TILE) // 2
 RADIUS = int(TILE * 0.30)
-TOP = (0xA4, 0x9B, 0xFF)
-MID = (0x6C, 0x67, 0xF2)
-BOTTOM = (0x27, 0xD3, 0xB4)
+TOP = (0xF4, 0xB1, 0x83)
+MID = (0xD9, 0x77, 0x36)
+BOTTOM = (0x9C, 0x3D, 0x12)
 
 
 def mix(a, b, t):

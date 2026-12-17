@@ -321,7 +321,7 @@ private fun SettingsScreenPreview() {
             mutableStateOf(
                 AppSettings(
                     theme = ThemeMode.DARK,
-                    accent = Accent.IRIS,
+                    accent = Accent.EMBER,
                     density = UiDensity.COMFORTABLE,
                 ),
             )

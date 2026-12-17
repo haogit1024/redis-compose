@@ -51,7 +51,7 @@ fun ThemeChoiceCard(
     choice: ThemeMode,
     selected: Boolean,
     onClick: () -> Unit,
-    accent: Accent = Accent.IRIS,
+    accent: Accent = Accent.EMBER,
     modifier: Modifier = Modifier,
 ) {
     val colors = LocalAppColors.current

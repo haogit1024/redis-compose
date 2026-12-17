@@ -20,7 +20,7 @@ class SettingsSerializationTest {
     fun `defaults match the design defaults`() {
         val settings = AppSettings()
         assertEquals(ThemeMode.SYSTEM, settings.theme)
-        assertEquals(Accent.IRIS, settings.accent)
+        assertEquals(Accent.EMBER, settings.accent)
         assertEquals(UiDensity.COMFORTABLE, settings.density)
         assertEquals(KeyView.TREE, settings.keyView)
         assertEquals(ValueFormat.AUTO, settings.defaultValueFormat)
