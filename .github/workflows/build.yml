@@ -56,22 +56,24 @@ jobs:
         include:
           - os: macos-latest
             task: packageDmg
-            glob: "**/*.dmg"
+            # Keep the glob relative to the format folder so upload-artifact
+            # stores the installer at the archive root, not under dmg/.
+            glob: "dmg/*.dmg"
             artifact: redis-compose-macos-arm64
             dmgSuffix: "-arm64"
           # macos-latest is Apple Silicon; Intel Macs need their own x64 build.
           - os: macos-15-intel
             task: packageDmg
-            glob: "**/*.dmg"
+            glob: "dmg/*.dmg"
             artifact: redis-compose-macos-x64
             dmgSuffix: "-x64"
           - os: ubuntu-latest
             task: packageDeb
-            glob: "**/*.deb"
+            glob: "deb/*.deb"
             artifact: redis-compose-linux-x64
           - os: windows-latest
             task: packageMsi
-            glob: "**/*.msi"
+            glob: "msi/*.msi"
             artifact: redis-compose-windows-x64
     runs-on: ${{ matrix.os }}
 

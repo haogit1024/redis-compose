@@ -8,7 +8,7 @@ plugins {
 
 ktlint {
     filter {
-        exclude { it.file.path.contains("/build/") }
+        exclude { it.file.invariantSeparatorsPath.contains("/build/") }
     }
 }
 
